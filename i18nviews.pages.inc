@@ -6,7 +6,7 @@
 
 // This needs i18n_string page library and some views admin functions
 require_once backdrop_get_path('module', 'i18n_string') . '/i18n_string.pages.inc';
-require_once backdrop_get_path('module', 'views') . '/includes/admin.inc';
+require_once backdrop_get_path('module', 'views_ui') . '/views_ui.admin.inc';
 
 /**
  * Provide a better organized views translation page grouping strings by display.

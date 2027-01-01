@@ -1,11 +1,8 @@
+type = module
 name = Views translation
-description = Translation of views strings and content selection for views. Requires Views 3.x
-dependencies[] = views
-dependencies[] = i18n_string
+description = Translation of views strings and content selection for views.
 package = Multilingual - Internationalization
 backdrop = 1.x
-type = module
 
-; i18n translation class
-; i18n hooks
-; Handlers, Plugins
+dependencies[] = views_ui
+dependencies[] = i18n_string
